@@ -1,0 +1,125 @@
+.thumbnail {
+  width: 100%;
+  z-index: 0;
+}
+
+.video-title {
+  margin-top: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.video-author,
+.video-stats {
+  font-size: 12px;
+  color: #606060;
+}
+
+.video-author {
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+  width: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.thumbnail-row {
+  position: relative;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+@media (max-width: 750px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 751px) and (max-width: 999px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.video-time {
+  background-color: black;
+  color: white;
+  position: absolute;
+  right: 5px;
+  bottom: 8px;
+  padding: 4px;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.channel-picture-hover {
+  display: flex;
+  position: relative;
+}
+
+.channel-picture-hover .tool-tip {
+  display: flex;
+  position: absolute;
+  flex-direction: row;
+  align-items: center;
+  top: 45px;
+  background-color: white;
+  padding: 10px;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  transition: hover 0.15s;
+  opacity:0;
+  pointer-events: none;
+}
+
+.channel-picture-hover:hover .tool-tip {
+  opacity:1;
+}
+
+.author-name-tooltip {
+  font-size: 17px;
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.channel-picture-tooltip-c {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.profile-picture-intooltip {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+}
+
+.subscribers-count {
+  color: gray;
+  width: 160px;
+}
